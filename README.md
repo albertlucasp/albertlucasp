@@ -1,16 +1,37 @@
 ## Hi there 👋
 
-<!--
-**albertlucasp/albertlucasp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Albert — focused on data analytics and data engineering.
 
-Here are some ideas to get you started:
+I build data pipelines and analytical systems, working with structured data to generate insights and support decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚙️ What I Do
+- Build end-to-end data pipelines (ingestion → warehouse → dashboard)
+- Transform and model data using SQL
+- Develop analytical dashboards and reporting systems
+
+---
+
+### 🧰 Tech Stack
+- **Languages:** Python, SQL  
+- **Data:** BigQuery, PostgreSQL  
+- **Tools:** dbt, Airflow (learning), Git  
+- **Visualization:** Looker Studio, Power BI  
+
+---
+
+### 🚧 Current Focus
+- Developing real-world data engineering & analytics projects  
+- Strengthening SQL and data modeling skills  
+- Exploring cloud-based data workflows  
+
+---
+
+### 📊 Projects
+- (Coming soon) End-to-end data pipeline project from Data Engineering Zoomcamp  
+
+---
+
+### 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/albertlucasp
