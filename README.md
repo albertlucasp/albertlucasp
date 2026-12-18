@@ -20,6 +20,7 @@
   <a href="https://www.linkedin.com/in/albertlucasp" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 </p>
 
+<h3 align="left">Languages and tools:</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,docker,python,bash,gcp,github,githubactions,linux,md,mysql,postgres,terraform" alt="Skills" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" width="48" height="48" />
