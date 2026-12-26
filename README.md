@@ -13,7 +13,7 @@
 
 - 🧑‍💻 All of my projects are available at [github.com/albertlucasp](https://github.com/albertlucasp/)
 
-- 📫 How to reach me: [linkedin.com/in/albertlucasp](https://www.linkedin.com/in/albertlucasp) | [pasaribu.albertlucas@gmail.com](pasaribu.albertlucas@gmail.com)
+- 📫 How to reach me: [linkedin.com/in/albertlucasp](https://www.linkedin.com/in/albertlucasp) | [pasaribu.albertlucas@gmail.com](mailto:pasaribu.albertlucas@gmail.com)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
